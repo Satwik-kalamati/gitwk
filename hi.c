@@ -6,5 +6,7 @@ int main()
     scanf("%d %d",&a,&b);
     printf("sum = %d",a+b);
 
+     printf("Diff = %d",a-b);
+
     return 0;
 }
